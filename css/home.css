@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d0d0d;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* ======== CONTAINER ======== */
+div.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #1a1a1a;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  border-radius: 10px;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+  background: linear-gradient(90deg, #e70202, #6600ff);
+  color: #ffffff;
+  padding: 20px 0;
+  border-radius: 10px 10px 0 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #0077ff;
+}
+
+/* ======== MAIN ======== */
+main {
+  padding: 30px 20px;
+}
+
+h2 {
+  color: #ff0000;
+  border-left: 5px solid #00b7ff;
+  padding-left: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+fieldset {
+  background: #262626;
+  border: 2px solid #ff0000;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+legend {
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+/* ======== BOTÕES ======== */
+a, button {
+  display: inline-block;
+  background-color: #28a745;
+  color: white !important;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 5px;
+  margin-top: 10px;
+  transition: background-color 0.3s, transform 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+a:hover, button:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+  background: #cf0202;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 0 0 10px 10px;
+  margin-top: 20px;
+}
+
+footer nav a {
+  color: #008cff;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 5px;
+}
+
+footer nav a:hover {
+  text-decoration: underline;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  header nav a {
+    display: block;
+    margin: 5px 0;
+  }
+
+  table, td {
+    display: block;
+    width: 100%;
+  }
+
+  td {
+    margin-bottom: 20px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}

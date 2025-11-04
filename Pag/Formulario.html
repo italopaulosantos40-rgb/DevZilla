@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devizilla Tec - Cursos Online</title>
+  <link rel="stylesheet" href="../CSS/formulario.css">
+  <link rel="icon" href="../Imag/Devizilla_log.jpg" type="image/jpg" />
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <img src="../Imag/Devizilla_log.jpg" alt="Logo da Devizilla Tec" width="120" />
+    </div>
+
+    <div class="header-center">
+      <h1>Devizilla Tec</h1>
+      <nav class="menu-botoes">
+        <a href="../Home.html">Início</a>
+        <a href="Curiosidades.html">Curiosidades</a>
+        <a href="Cursos.html">Cursos</a>
+        <a href="Perguntas.html">Dúvidas</a>
+        <a href="Contato.html">Contato</a>
+        <a href="Professores.html">Professores</a>
+        <a href="Avaliaçao.html">Avaliação</a>
+        <a href="Depoimentos.html">Depoimentos</a>
+
+
+
+        <a href="Login.html" class="login-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="form-container">
+      <section id="sobre">
+        <h2>Formulário de Inscrição</h2>
+        <p>Preencha os dados abaixo para se inscrever no curso online de tecnologia.</p>
+      </section>
+
+      <section id="formulario">
+        <form action="#" method="post" novalidate>
+          <div class="form-grid">
+
+            <!-- COLUNA ESQUERDA -->
+            <div class="coluna-esquerda">
+              <fieldset>
+                <legend>Dados Pessoais</legend>
+
+                <div class="input-field">
+                  <label for="nome">Nome Completo:</label>
+                  <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="input-field">
+                  <label for="email">E-mail:</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="input-field">
+                  <label for="telefone">Telefone:</label>
+                  <input type="tel" id="telefone" name="telefone" pattern="\+?\d{8,15}" placeholder="+5511999999999" required>
+                </div>
+
+                <div class="input-field">
+                  <label for="cpf">CPF:</label>
+                  <input type="text" id="cpf" name="cpf" pattern="\d{11}" maxlength="11"required>
+                </div>
+
+                <div class="input-field">
+                  <label for="nascimento">Data de Nascimento:</label>
+                  <input type="date" id="nascimento" name="nascimento" required>
+                </div>
+
+                <div class="input-field">
+                  <label>Gênero:</label>
+                <div class="radio-group">
+                  <input type="radio" id="masculino" name="genero" value="masculino" required>
+                  <label for="masculino">Masculino</label>
+                  <input type="radio" id="feminino" name="genero" value="feminino">
+                  <label for="feminino">Feminino</label>
+                  <input type="radio" id="outro" name="genero" value="outro">
+                  <label for="outro">Outro</label>
+                </div>
+                </div>
+
+                <div class="input-field">
+                  <label for="escolaridade">Escolaridade:</label>
+                  <select id="escolaridade" name="escolaridade" required>
+                    <option value="">Selecione...</option>
+                    <option value="fundamental">Ensino Fundamental</option>
+                    <option value="medio">Ensino Médio</option>
+                    <option value="tecnico">Curso Técnico</option>
+                    <option value="superior">Ensino Superior</option>
+                    <option value="pos">Pós-graduação</option>
+                  </select>
+                </div>
+
+                <div class="input-field">
+                  <label for="estado">Estado:</label>
+                  <input type="text" id="estado" name="estado" maxlength="2" required>
+                </div>
+
+
+                <div class="input-field">
+                  <label for="cidade">Cidade:</label>
+                  <input type="text" id="cidade" name="cidade" required>
+                </div>
+
+                
+                <div class="input-field">
+                  <label for="cep">CEP:</label>
+                  <input type="text" id="cep" name="cep" pattern="\d{8}" maxlength="8" required>
+                </div>
+
+                <div class="input-field">
+                  <label for="endereco">Endereço:</label>
+                  <input type="text" id="endereco" name="endereco" placeholder="Rua, Número, Complemento" required>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- COLUNA DIREITA -->
+            <div class="coluna-direita">
+              <fieldset>
+                <legend>Cursos</legend>
+
+                <div class="input-field">
+                  <label for="curso1">Curso 1:</label>
+                  <select id="curso1" name="curso1" required>
+                    <option value="">Selecione...</option>
+                    <option value="html5">Curso de HTML5</option>
+                    <option value="javascript">Curso de JavaScript</option>
+                    <option value="css3">Curso de CSS3</option>
+                    <option value="python">Curso de Python</option>
+                    <option value="progweb">Programação Web</option>
+                    <option value="frontbackend">Front e Back-End</option>
+                    <option value="ia">Inteligência Artificial (IA)</option>
+                    <option value="seginfo">Segurança da Informação</option>
+
+                  </select>
+                </div>
+
+                <div class="input-field">
+                  <label for="curso2">Curso 2 (Opcional):</label>
+                  <select id="curso2" name="curso2">
+                    <option value="">Selecione...</option>
+                    <option value="html5">Curso de HTML5</option>
+                    <option value="javascript">Curso de JavaScript</option>
+                    <option value="css3">Curso de CSS3</option>
+                    <option value="python">Curso de Python</option>
+                    <option value="progweb">Programação Web</option>
+                    <option value="frontbackend">Front e Back-End</option>
+                    <option value="ia">Inteligência Artificial (IA)</option>
+                    <option value="seginfo">Segurança da Informação</option>
+                  </select>
+                </div>
+
+                <div class="input-field">
+                  <label for="curso3">Curso 3 (Opcional):</label>
+                  <select id="curso3" name="curso3">
+                    <option value="">Selecione...</option>
+                    <option value="html5">Curso de HTML5</option>
+                    <option value="javascript">Curso de JavaScript</option>
+                    <option value="css3">Curso de CSS3</option>
+                    <option value="python">Curso de Python</option>
+                    <option value="progweb">Programação Web</option>
+                    <option value="frontbackend">Front e Back-End</option>
+                    <option value="ia">Inteligência Artificial (IA)</option>
+                    <option value="seginfo">Segurança da Informação</option>
+                  </select>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Pagamento</legend>
+                <div class="input-field">
+                  <label for="forma_pagamento">Forma de Pagamento:</label>
+                  <select id="forma_pagamento" name="forma_pagamento" required>
+                    <option value="">Selecione...</option>
+                    <option value="cartao">Cartão de Crédito</option>
+                    <option value="boleto">Boleto Bancário</option>
+                    <option value="pix">PIX</option>
+                  </select>
+                </div>
+
+                <div class="input-field">
+                  <label for="parcelas">Parcelamento (apenas para cartão):</label>
+                  <select id="parcelas" name="parcelas">
+                    <option value="1">1x sem juros</option>
+                    <option value="2">2x sem juros</option>
+                    <option value="3">3x sem juros</option>
+                    <option value="4">4x sem juros</option>
+                    <option value="5">5x sem juros</option>
+                    <option value="6">6x sem juros</option>
+                  </select>
+                </div>
+              </fieldset>
+            </div>
+          </div>
+
+          <div class="botoes">
+            <button type="submit">Enviar Inscrição</button>
+            <button type="reset">Limpar Formulário</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Plataforma de Cursos Online. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

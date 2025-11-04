@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devizilla Tec - Cursos Online</title>
+  <link rel="stylesheet" href="../CSS/enviecurso.css">
+  <link rel="icon" href="../Imag/Devizilla_log.jpg" type="image/jpg" />
+</head>
+<body>
+  <header class="container-header">
+    <div class="header-right">
+      <img src="../Imag/Devizilla_log.jpg" alt="Logo da Devizilla Tec" width="120" />
+    </div>
+
+    <div class="header-center">
+      <h1>Devizilla Tec</h1>
+      <nav class="menu-botoes">
+
+        <a href="../Home.html">Início</a>
+        <a href="Curiosidades.html">Curiosidades</a>
+        <a href="Cursos.html">Cursos</a>
+        <a href="Perguntas.html">Dúvidas</a>
+        <a href="Contato.html">Contato</a>
+        <a href="Professores.html">Professores</a>
+        <a href="Avaliaçao.html">Avaliação</a>
+        <a href="Depoimentos.html">Depoimentos</a>
+
+        <a href="Login.html" class="login-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="form-container">
+      <section id="sobre">
+        <h2>Divulgue aqui seu Curso</h2>
+        <p>Esta página é dedicada à divulgação e venda de cursos na área de tecnologia. Aqui você pode cadastrar seu curso para vendê-lo para milhares de alunos.</p>
+      </section>
+
+      <section id="formulario">
+        <div class="form-box">
+          <form action="#" method="post" novalidate>
+            <fieldset>
+              <legend>Informações do Curso</legend>
+
+              <div class="input-field">
+                <label for="nomeCurso">Nome do Curso: *</label>
+                <input type="text" id="nomeCurso" name="nomeCurso" required  />
+              </div>
+
+              <div class="input-field">
+                <label for="descricao">Descrição: *</label>
+                <textarea id="descricao" name="descricao" rows="4" required maxlength="500"></textarea>
+              </div>
+
+              <div class="input-field">
+                <label for="categoria">Categoria: *</label>
+                <select id="categoria" name="categoria" required>
+                  <option value="">--Selecione--</option>
+                  <option value="programacao">Programação</option>
+                  <option value="dados">Ciência de Dados</option>
+                  <option value="seguranca">Segurança</option>
+                  <option value="ia">Inteligência Artificial</option>
+                  <option value="cloud">Computação em Nuvem</option>
+                  <option value="outros">Outros...</option>
+                </select>
+              </div>
+
+              <div class="input-field">
+                <label for="preco">Preço (R$): *</label>
+                <input type="number" id="preco" name="preco" required min="0" step="0.01" />
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Dados do Instrutor</legend>
+
+              <div class="input-field">
+                <label for="nomeInstrutor">Nome do Instrutor: *</label>
+                <input type="text" id="nomeInstrutor" name="nomeInstrutor" required maxlength="100" />
+              </div>
+
+              <div class="input-field">
+                <label for="email">Email: *</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+
+              <div class="input-field">
+                <label for="telefone">Telefone (opcional):</label>
+                <input type="tel" id="telefone" name="telefone" pattern="\+?\d{8,15}" placeholder="+5511999999999" />
+              </div>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Enviar Curso</button>
+            <button type="reset" class="reset-btn">Limpar</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container-footer">
+    <p>&copy; 2025 Plataforma de Cursos Online. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devzilla - Plataforma de Cursos Online</title>
+  <link rel="icon" href="../Imag/Devizilla_log.jpg" type="image/jpg" />
+  <link rel="stylesheet" href="../css/perguntas.css">
+
+</head>
+<body>
+
+   <header>
+    <table width="100%">
+      <tr>
+        <td>
+            <h1 class="negrito">Devzilla</h1>
+            <nav>
+              <a href="../Home.html" class="botao">Início</a>
+              <a href="Curiosidades.html" class="botao">Curiosidades</a>
+              <a href="Cursos.html" class="botao">Cursos</a>
+              <a href="Contato.html" class="botao">Contato</a>
+              <a href="Professores.html" class="botao">Professores</a>
+              <a href="Formulario.html" class="botao">Inscrição</a>
+              <a href="Avaliaçao.html" class="botao">Avaliação</a>
+              <a href="Depoimentos.html" class="botao">Depoimentos</a>
+              <a href="EnvieCurso.html" class="botao">Divugação</a>
+            </nav>
+        </td>
+      </tr>
+    </table>
+  </header>
+
+ <main>
+
+  <section aria-label="Conteúdo principal com perguntas e formulário">
+    
+      <section id="sobre-cursos">
+        <h2 class="Sobre">Sobre os Cursos</h2>
+        <article>
+          <h3 class="pergunta">1. Os cursos são 100% online?</h3>
+          <p>Sim, todos os nossos cursos são totalmente online e você pode acessar de qualquer lugar.</p>
+        </article>
+        <article>
+          <h3 class="pergunta">2. Por quanto tempo terei acesso aos cursos?</h3>
+          <p>Você terá acesso ilimitado por 1 ano a partir da data da compra.</p>
+        </article>
+      </section>
+
+      <section id="pagamento">
+        <h2 class="Sobre">Pagamento</h2>
+        <article>
+          <h3 class="pergunta">3. Quais formas de pagamento são aceitas?</h3>
+          <p>Aceitamos cartões de crédito, boleto bancário e Pix.</p>
+        </article>
+        <article>
+          <h3 class="pergunta">4. Posso parcelar o valor dos cursos?</h3>
+          <p>Sim, é possível parcelar em até 12x no cartão de crédito.</p>
+        </article>
+      </section>
+
+      <section id="certificados">
+        <h2 class="Sobre">Certificados</h2>
+        <article>
+          <h3 class="pergunta">5. Os cursos oferecem certificado?</h3>
+          <p>Sim, ao concluir o curso e realizar a avaliação final, você pode emitir seu certificado digital.</p>
+        </article>
+        <article>
+          <h3 class="pergunta">6. O certificado é reconhecido pelo MEC?</h3>
+          <p>Nossos cursos são de formação livre, não exigem reconhecimento do MEC. Eles são válidos para horas extracurriculares e currículo.</p>
+        </article>
+      </section>
+
+      <section id="duvidas">
+        <h2 class="negrito">Envie sua dúvida</h2>
+        <p>Se não encontrou a resposta que procurava, envie sua pergunta para nossa equipe:</p>
+
+        <form action="enviar-duvida.php" method="post">
+          <fieldset class="Formulario">
+            <legend class="pergunta">Formulário de Dúvidas</legend>
+
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="pergunta">Sua dúvida:</label><br>
+            <textarea id="pergunta" name="pergunta" rows="5" required></textarea><br><br>
+
+            <button type="submit" class="forms">Enviar</button>
+            <button type="reset" class="forms">Limpar</button>
+          </fieldset>
+        </form>
+      </section>
+
+  </section>
+
+</main>
+
+<footer>
+  <nav>
+    <a href="#" class="botao">Início</a>
+    <a href="Contato.html" class="botao">Fale Conosco</a>
+  </nav>
+  <p>&copy; 2025 Cursos Tech. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
+
+
+

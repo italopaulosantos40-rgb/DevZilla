@@ -1,0 +1,74 @@
+
+body {
+    background-color: rgb(8, 8, 8);
+    color: white;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #00ff40;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.botao:hover {
+  background-color: #0056b3; /* azul escuro */
+  transform: scale(1.05); /* leve aumento ao passar o mouse */
+  color: white;
+}
+
+.botao:active {
+    background-color: red;
+    color: #ffffff;
+}
+
+.negrito {
+    color: rgb(255, 0, 0);
+
+}
+
+.forms {
+  display: inline-block;
+  background-color: #00ff40;
+  color: rgb(0, 0, 0);
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.forms:hover {
+  background-color: #0056b3;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.forms:active {
+    background-color: red;
+    color: #ffffff;
+}
+
+.cor {
+    color: orange;
+}
+
+.avaliar {
+    background-color: rgb(14, 14, 14);
+}
+
+.curso {
+    background-color: rgb(14, 14, 14);
+}
+
+header, footer, #sobre {
+  text-align: center;
+}
+
+
+

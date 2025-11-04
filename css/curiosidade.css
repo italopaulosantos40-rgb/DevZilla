@@ -1,0 +1,140 @@
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background-color: rgb(8, 8, 8); /* fundo bem escuro */
+  color: white; /* texto principal */
+  text-align: center;
+}
+
+/* Cabeçalho e rodapé */
+header, footer {
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px;
+  border: 2px solid cyan; /* borda em cyan */
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background: linear-gradient(90deg, #00ffff, #0056b3); /* gradiente azul/cyan */
+  color: white;
+}
+
+.header-center {
+  flex: 1;
+  text-align: center;
+}
+
+/* Menu de navegação – BOTÕES CYAN */
+.menu-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.menu-botoes a {
+  background: #28a745;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(40, 167, 69, 0.3);
+  min-width: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-botoes a:hover,
+.login-link:hover,
+.batao:hover {
+  background-color: #0056b3; /* azul escuro no hover */
+  color: white;
+  transform: scale(1.05);
+}
+
+.menu-botoes a:active,
+.login-link:active,
+.batao:active {
+  background-color: red;
+  color: #ffffff;
+}
+
+header img {
+  border-radius: 8px;
+  margin-left: 20px;
+}
+
+/* Conteúdo principal */
+main {
+  background-color: #1a1a1a; /* caixa escura */
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px;
+}
+
+/* Títulos de seções */
+.depoimentos-container h1,
+h2 {
+  color: rgb(255, 0, 0); /* vermelho */
+}
+
+h2 {
+  border-left: 5px solid cyan; /* borda cyan */
+  padding-left: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Estilo dos fieldsets */
+fieldset.caixa {
+  background-color: #1a1a1a;
+  border: 2px solid cyan; /* borda cyan */
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+legend {
+  color: rgb(255, 0, 0); /* vermelho */
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+/* Texto destacado */
+.negrito {
+  color: rgb(255, 0, 0);
+  font-weight: bold;
+}
+
+.curiosidades {
+  color: rgb(255, 75, 75);
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  background: linear-gradient(90deg, #00ffff, #0056b3); /* gradiente azul/cyan */
+  color: white;
+  border-radius: 8px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+  .menu-botoes {
+      flex-direction: column;
+  }
+
+  .login-link {
+      margin-left: 0;
+  }
+}
